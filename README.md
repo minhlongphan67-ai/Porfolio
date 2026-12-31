@@ -9,7 +9,7 @@ Designed with a unified monochrome BI design system, zero-pivot dynamic array da
 
 ## Key Features & Architecture
 
-### 1. Dual-Pipeline Data Ingestion (`Sheet1` & `Registration`)
+### 1. Dual-Pipeline Data Ingestion (`Database` & `Registration`)
 * **Self-Service Student Registration Portal (`Registration`):**
   * **Dynamic Mode Switching (`Worksheet_Change`):** Toggles seamlessly between **New Student** and **Continuing Student** workflows—automatically clearing and unlocking input fields (`#E8F1F8`) for new admits or running a bottom-up search to auto-populate active profiles for returning students.
   * **Automated ID Pool & Business Rules (`SubmitRegistration`):** Assigns the lowest available recycled identifier (`"000" & ID`) from graduated cohorts for new students, enforces duplicate-term registration blocks, auto-advances class standing on Fall terms, computes credit load (`3 units/course`) and `Full-Time` (`≥12 units`) vs. `Part-Time` status, and appends validated records directly to `Sheet1`.
